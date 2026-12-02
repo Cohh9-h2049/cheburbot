@@ -26,8 +26,3 @@ curl -fsSL https://raw.githubusercontent.com/Cohh9-h2049/cheburbot/main/install.
 Обновление — тот же one-liner (конфиг `/etc/cheburbot.env` сохраняется).
 Смена токенов: правь `/etc/cheburbot.env` и `systemctl restart cheburbot`.
 
-## Выпуск версии
-```bash
-git tag v1.0.0 && git push origin v1.0.0
-```
-GitHub Actions соберёт бинарники (amd64/arm64) и опубликует релиз.
