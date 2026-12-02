@@ -1,0 +1,4 @@
+cheburbot
+cheburbot-linux-*
+*.env
+.env
